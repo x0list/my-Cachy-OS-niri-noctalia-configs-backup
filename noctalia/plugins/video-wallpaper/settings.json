@@ -1,0 +1,17 @@
+{
+  "activeBackend": "qt6-multimedia",
+  "automationMode": "random",
+  "automationTime": 300,
+  "fillMode": "fit",
+  "mpvSocket": "/tmp/mpv-socket",
+  "profile": "default",
+  "volume": 1,
+  "wallpapersFolder": "/home/x0list/Изображения/WallpapersVideo",
+  "thumbCacheReady": false,
+  "HDMI-A-1": {
+    "currentWallpaper": "/home/x0list/Изображения/WallpapersVideo/wallhack-awakening-sora.3840x2160.mp4",
+    "isPlaying": true,
+    "noctaliaWallpaper": "/home/x0list/Изображения/Wallpapers/wallhaven-k81776_1920x1080.png"
+  },
+  "enabled": true
+}

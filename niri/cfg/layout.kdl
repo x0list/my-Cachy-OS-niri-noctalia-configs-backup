@@ -1,0 +1,45 @@
+    layout {
+        gaps 16 // Gap between windows
+        center-focused-column "never" // Don’t auto-center focused column
+
+        background-color "transparent" // <- needed for noctalia-shell to set wallpaper
+
+        preset-column-widths {
+            proportion 0.33333
+            proportion 0.5
+            proportion 0.66667
+        }
+        preset-window-heights {
+                proportion 0.33333
+                proportion 0.5
+                proportion 0.66667
+        }
+        struts {}
+
+        focus-ring {
+                    width 2
+                    active-color "#7fc8ff"
+                    inactive-color "#00000000"
+         }
+         shadow {
+             on
+             softness 30
+             spread 5
+             offset x=0 y=5
+             draw-behind-window false
+             color "#00000000"
+         }
+}
+
+        blur {
+            passes 2
+            offset 3.0
+            noise 0.03
+            saturation 1.0
+}
+
+window-rule {
+    geometry-corner-radius 10
+    clip-to-geometry true
+    draw-border-with-background false // Ключевой фикс, чтобы прозрачность не ломалась под фокусом!
+}

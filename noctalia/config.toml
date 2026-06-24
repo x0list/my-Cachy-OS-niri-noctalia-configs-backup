@@ -1,0 +1,3 @@
+[theme]
+style_sheet = "~/.config/noctalia/styles.css"
+enable_custom_styles = true
